@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Se for usar Font Awesome para o ícone da costa da carta -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> -->
+</head>
+<body>
+    <h1>Jogo da Memória</h1>
+    <p id="moves-counter">Movimentos: 0</p> <!-- Novo elemento -->
+    <div id="board">
+        <!-- As cartas serão geradas aqui pelo JavaScript -->
+    </div>
+    <button id="restart">Reiniciar</button>
+    <div id="win-message" class="hidden">
+        <p>Parabéns! Você encontrou todos os pares!</p>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

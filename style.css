@@ -1,0 +1,115 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #282c34; /* Fundo escuro */
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Adicione este estilo para o contador de movimentos */
+#moves-counter {
+    margin-top: 15px;
+    font-size: 1.2em;
+    color: #f0fc08; /* Uma cor que se destaque */
+    font-weight: bold;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas */
+    gap: 10px; /* Espaçamento entre as cartas */
+    width: 100%;
+    max-width: 500px; /* Largura máxima do tabuleiro */
+    padding: 10px;
+    background-color: #3a3f47;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card {
+    width: 100px; /* Largura da carta */
+    height: 100px; /* Altura da carta */
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.6s ease-in-out; /* Aumente a duração da transição */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.front-face, .back-face {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    color: #ffffff;
+}
+
+.front-face {
+    background-color: #ffeb3b; /* Cor da carta virada */
+    transform: rotateY(180deg);
+    color: #333;
+}
+
+.back-face {
+    background-color: #61dafb; /* Cor da costa da carta */
+}
+
+.card.flipped {
+    transform: rotateY(180deg);
+}
+
+.card.matched {
+    box-shadow: 0 0 10px 3px rgba(0, 255, 0, 0.5); /* Sombra verde */
+    cursor: default;
+}
+
+#restart {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#restart:hover {
+    background-color: #0056b3;
+}
+
+#win-message {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #28a745;
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hidden {
+    display: none;
+}
